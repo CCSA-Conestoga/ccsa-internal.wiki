@@ -1,3 +1,3 @@
 Here are the meeting notes:
-* Notes 1
-* Notes 2
+* [Meeting Minutes #1](meetingminutes1)
+* [Meeting Minutes #2](meetingminutes2)
