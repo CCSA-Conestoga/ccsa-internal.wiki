@@ -1,1 +1,1 @@
-Welcome to the meeting-minutes wiki!
+Here should be the links to the meeting minutes
